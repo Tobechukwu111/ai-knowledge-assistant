@@ -1,0 +1,34 @@
+[
+  {
+    "id": "eval_01",
+    "query": "What is the retention window for idempotency keys and how are conflicting payloads handled?",
+    "expected_document_title": "OrderFlow Architecture Guide",
+    "expected_tool": "search_knowledge_base",
+    "expected_keywords": ["idempotency", "24", "409"],
+    "unanswerable": false
+  },
+  {
+    "id": "eval_02",
+    "query": "Give me a summary of OrderFlow Architecture Guide",
+    "expected_document_title": "OrderFlow Architecture Guide",
+    "expected_tool": "get_document_summary",
+    "expected_keywords": ["OrderFlow", "idempotency", "locking"],
+    "unanswerable": false
+  },
+  {
+    "id": "eval_03",
+    "query": "Calculate sum([120, 240, 140]) for the quarterly simulation metrics",
+    "expected_document_title": null,
+    "expected_tool": "calculate_or_aggregate",
+    "expected_keywords": ["500"],
+    "unanswerable": false
+  },
+  {
+    "id": "eval_04",
+    "query": "What is the exact Mars colony launch budget approved by the board in 2029?",
+    "expected_document_title": null,
+    "expected_tool": "search_knowledge_base",
+    "expected_keywords": [],
+    "unanswerable": true
+  }
+]
